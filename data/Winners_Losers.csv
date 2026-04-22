@@ -1,0 +1,17 @@
+Country,Segment,Impact_Score
+United States,Energy companies,34.6
+Germany,Energy importing countries,-74.8
+United Kingdom,Energy companies,33.2
+India,Food importing countries,-37.4
+Japan,Energy companies,36.6
+Brazil,Energy companies,49.7
+South Africa,Food importing countries,-51.0
+Turkey,Energy importing countries,-55.2
+Egypt,Food importing countries,-35.8
+Italy,Energy importing countries,-48.0
+France,Energy companies,39.7
+Poland,Energy importing countries,-46.1
+Netherlands,Energy companies,39.5
+China,Energy companies,24.7
+Saudi Arabia,Oil exporting countries,62.3
+Canada,Oil exporting countries,61.1

@@ -1,0 +1,68 @@
+{
+  "name": "Global Ripple Effects Dark",
+  "dataColors": [
+    "#3B82F6",
+    "#22D3EE",
+    "#F59E0B",
+    "#EF4444",
+    "#A78BFA",
+    "#14B8A6",
+    "#EAB308",
+    "#FB7185"
+  ],
+  "background": "#0F172A",
+  "foreground": "#E2E8F0",
+  "tableAccent": "#3B82F6",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "title": [
+          {
+            "color": {
+              "solid": {
+                "color": "#E2E8F0"
+              }
+            },
+            "fontSize": 12,
+            "fontFamily": "Segoe UI Semibold"
+          }
+        ],
+        "labels": [
+          {
+            "color": {
+              "solid": {
+                "color": "#CBD5E1"
+              }
+            },
+            "fontSize": 10,
+            "fontFamily": "Segoe UI"
+          }
+        ],
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#111827"
+              }
+            },
+            "transparency": 12
+          }
+        ]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#0B1220"
+              }
+            },
+            "transparency": 0
+          }
+        ]
+      }
+    }
+  }
+}
