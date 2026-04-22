@@ -1,0 +1,20 @@
+{
+  "name": "Global_Ripple_Effects",
+  "compatibilityLevel": 1565,
+  "model": {
+    "culture": "en-US",
+    "dataAccessOptions": {
+      "legacyRedirects": true,
+      "returnErrorValuesAsNull": true
+    },
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "tables": [],
+    "relationships": [],
+    "annotations": [
+      {
+        "name": "PBI_Description",
+        "value": "Scaffold model. Load CSV files and create tables/relationships in Power BI Desktop."
+      }
+    ]
+  }
+}

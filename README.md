@@ -12,6 +12,7 @@ This repository contains a complete Power BI-ready project package for:
 - Data model relationship spec in `powerbi/Data_Model_and_Relationships.md`
 - DAX measures in `powerbi/DAX_Measures.md`
 - 7-page dashboard build guide in `powerbi/Report_Build_Guide.md`
+- PBIP scaffold in `pbip/`
 
 ## Dataset files
 
@@ -36,6 +37,13 @@ This repository contains a complete Power BI-ready project package for:
 6. Import theme file `powerbi/Global_Ripple_Effects_Theme.json`.
 7. Build pages using `powerbi/Report_Build_Guide.md`.
 8. Save as `Global_Ripple_Effects.pbix`.
+
+## Use the PBIP scaffold
+
+If you prefer Power BI Project format (`.pbip`), start from:
+
+- `pbip/Global_Ripple_Effects.pbip`
+- `pbip/README_PBIP_SCAFFOLD.md`
 
 ## Regenerate sample data
 

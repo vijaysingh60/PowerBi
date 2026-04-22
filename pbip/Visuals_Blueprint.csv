@@ -1,0 +1,14 @@
+Page,Visual_Type,Title,Axis_or_Location,Legend_or_Details,Values_or_Measure,Notes
+Overview,Card,Oil Price Shock KPI,,,Oil Price Change %,Format as percentage with 1 decimal
+Overview,Card,Average Inflation Increase,,,Avg Inflation Increase,Use conditional color
+Overview,Card,Stock Market % Drop,,,Stock Market % Drop,Negative in red
+Overview,Line chart,War and Event Timeline,Event_Timeline[Date],Event_Timeline[Category],Count of Event_Timeline[Event],Add annotation War Begins - Feb 2022
+Energy Impact,Line chart,Brent vs WTI Before and After War,Date_Dimension[Date],,Oil_Prices[Brent_Oil_Price]; Oil_Prices[WTI_Oil_Price],Add constant line on 2022-02-01
+Energy Impact,Filled map,Russian Energy Dependency by Country,Country_Metadata[Country],,Energy Dependency %,Tooltip include Region and Income_Level
+Food and Commodity Impact,Line chart,Wheat Price Trend,Date_Dimension[Date],,Commodity_Prices[Wheat_Price],Highlight post-war rise
+Food and Commodity Impact,Bar chart,Countries Most Affected by Inflation,Inflation[Country],,Inflation Change,Top N 10 by Inflation Change
+Inflation Analysis,Clustered bar,Pre vs Post-War Inflation by Country,Inflation[Country],,Pre-War Avg Inflation; Post-War Avg Inflation,Add country slicer
+Stock Market Reaction,Multi-line,Global Index Reaction,Date_Dimension[Date],Stock_Market[Index_Name],Stock_Market[Index_Value],Add text box on volatility
+Winners vs Losers,Clustered bar,Impact Score by Country,Winners_Losers[Country],Winners_Losers[Impact_Type],Winners_Losers[Impact_Score],Impact_Type from calculated column
+Global Map,Filled map,Inflation Increase Hotspots,Country_Metadata[Country],,Inflation Increase (Map),Tooltip energy dependency + inflation
+Cause-Effect,Decomposition tree,War to Market Impact Chain,,,Inflation Change,Explain by Region Income_Level Energy Dependency Impact_Type
